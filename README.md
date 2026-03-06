@@ -60,16 +60,6 @@ numpy
 matplotlib
 ```
 
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@misc{yourcitation2025,
-  title={DeepLabV3 Semantic Segmentation for Indoor Object Detection},
-  author={Your Name},
-  year={2025}
-}
 ```
 
 ## References
